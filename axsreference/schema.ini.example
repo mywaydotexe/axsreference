@@ -1,0 +1,39 @@
+# schema.ini -- what your barcodes mean.
+#
+# Copy this file to schema.ini and adapt it to your own setup.
+# Credentials live in axsreference.ini, which is a separate file.
+
+[axsreference]
+# Store barcodes that are NOT a reference as well (a supplier's own code, a
+# parcel number). They end up in the field named by barcodefield below.
+barcodeidentify   = true
+
+# Names of the custom fields in Paperless. They must match EXACTLY, including
+# capitalisation -- axsreference looks them up by name, not by id.
+barcodefield      = Barcode
+organisationfield = Organisation
+locationfield     = Location
+numberfield       = Reference Number
+
+# ---------------------------------------------------------------------------
+# First part of the barcode.
+#
+#   CODE = label
+#
+# CODE is what the barcode carries (uppercase letters). The label must match
+# the select option of the custom field named in organisationfield above.
+# ---------------------------------------------------------------------------
+[organisations]
+ACM = ACME Corporation
+EXA = Example Organisation
+SOC = Soccer Club
+
+# ---------------------------------------------------------------------------
+# Second part of the barcode -- same rule, for locationfield.
+# ---------------------------------------------------------------------------
+[locations]
+WH1 = Warehouse 1
+HO1 = Home Office Mike
+HO2 = Home Office Adam
+BIN = Binder
+SHR = Shredder

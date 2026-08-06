@@ -1,0 +1,10 @@
+# axsreference.ini -- credentials only.
+#
+# Copy this file to axsreference.ini and fill in your own values.
+# axsreference.ini is excluded from version control.
+#
+# Read after schema.ini, so a value set here takes precedence.
+
+[axsreference]
+apitoken     = YOUR_PAPERLESS_API_TOKEN
+paperlessurl = http://your-paperless-instance:8000

@@ -1,0 +1,17 @@
+axsreference.ini
+**/axsreference.ini
+schema.ini
+**/schema.ini
+
+__pycache__/
+*.pyc
+*.pyo
+
+*.bak
+*.bak.*
+*.old
+*.original
+
+.idea/
+.vscode/
+*.swp
